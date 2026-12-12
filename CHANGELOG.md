@@ -1,5 +1,10 @@
 # Change Log
 
+## 1.3.4 (Dec 12, 2026)
+
+- Abort a dead ssl peer within the keepalive timeout.
+- Changed minimal version of the 'tubus' dependency library.
+
 ## 1.3.3 (Oct 31, 2026)
 
 - Logcat logging on the android platform
